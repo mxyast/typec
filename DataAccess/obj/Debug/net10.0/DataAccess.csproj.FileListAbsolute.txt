@@ -1,0 +1,17 @@
+/Users/xyas/Documents/C#/typec/DataAccess/bin/Debug/net10.0/DataAccess.deps.json
+/Users/xyas/Documents/C#/typec/DataAccess/bin/Debug/net10.0/DataAccess.runtimeconfig.json
+/Users/xyas/Documents/C#/typec/DataAccess/bin/Debug/net10.0/DataAccess.dll
+/Users/xyas/Documents/C#/typec/DataAccess/bin/Debug/net10.0/DataAccess.pdb
+/Users/xyas/Documents/C#/typec/DataAccess/bin/Debug/net10.0/Entities.dll
+/Users/xyas/Documents/C#/typec/DataAccess/bin/Debug/net10.0/Entities.pdb
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.csproj.AssemblyReference.cache
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.AssemblyInfoInputs.cache
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.AssemblyInfo.cs
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.csproj.CoreCompileInputs.cache
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.csproj.Up2Date
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.dll
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/refint/DataAccess.dll
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.pdb
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/DataAccess.genruntimeconfig.cache
+/Users/xyas/Documents/C#/typec/DataAccess/obj/Debug/net10.0/ref/DataAccess.dll

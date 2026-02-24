@@ -1,0 +1,11 @@
+/Users/xyas/Documents/C#/typec/Entities/bin/Debug/net10.0/Entities.deps.json
+/Users/xyas/Documents/C#/typec/Entities/bin/Debug/net10.0/Entities.dll
+/Users/xyas/Documents/C#/typec/Entities/bin/Debug/net10.0/Entities.pdb
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/Entities.AssemblyInfoInputs.cache
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/Entities.AssemblyInfo.cs
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/Entities.csproj.CoreCompileInputs.cache
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/Entities.dll
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/refint/Entities.dll
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/Entities.pdb
+/Users/xyas/Documents/C#/typec/Entities/obj/Debug/net10.0/ref/Entities.dll
